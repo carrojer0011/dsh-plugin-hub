@@ -3,7 +3,7 @@
     "title": "DSH 插件库",
     "subtitle": "DeepSeek Harness 插件收录与评价",
     "source": "https://github.com/topics/dsh-plugin",
-    "updatedAt": "2026-12-05T06:10:16.698Z",
+    "updatedAt": "2026-12-06T05:56:59.554Z",
     "totalPlugins": 200,
     "enrichedAt": "2026-08-24T06:32:47.099Z",
     "syncStatus": "full"
@@ -112,7 +112,7 @@
       ],
       "description": "给纯文本模型外挂视觉能力：粘贴图片即得结构化 JSON 证据（OCR、版面、语义），号称全网最强 DSH 外挂视觉插件。",
       "summary": "补齐 DSH 最大短板「看图」的首选，识别结果结构化、可校验，非简单贴图。",
-      "stars": 5148,
+      "stars": 5153,
       "matchScore": 96,
       "mustInstall": true,
       "mustInstallReason": "文本模型看图是刚需，粘贴截图即可 OCR/看懂 UI，几乎人人需要。",
@@ -121,7 +121,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "openIssues": 3,
-      "forks": 159
+      "forks": 160
     },
     {
       "id": "agent-vision-toolkit",
@@ -134,7 +134,7 @@
       ],
       "description": "为纯文本模型设计的视觉工具箱：多图理解、图片问答、长截图 OCR、前端 UI 还原、GUI 自动化。",
       "summary": "工具链比单点看图更全，适合需要 UI 还原与 GUI 自动化的进阶用户。",
-      "stars": 1264,
+      "stars": 1265,
       "matchScore": 88,
       "pushedAt": "2026-10-13T09:12:47Z",
       "archived": false,
@@ -156,11 +156,11 @@
       "summary": "免费视觉链 + 像素级工具很实用，一条命令安装、无需 Python。",
       "stars": 1316,
       "matchScore": 85,
-      "pushedAt": "2026-12-04T08:13:48Z",
+      "pushedAt": "2026-12-06T04:30:17Z",
       "archived": false,
       "license": "MIT",
       "language": "JavaScript",
-      "openIssues": 1,
+      "openIssues": 4,
       "forks": 67
     },
     {
@@ -215,14 +215,14 @@
       ],
       "description": "自进化上下文数据库：统一 Agent 记忆、知识 RAG 与技能，字节跳动出品。",
       "summary": "大厂背书、架构完整，适合想把记忆/知识/技能统一管理的中重度用户。",
-      "stars": 43219,
+      "stars": 43250,
       "matchScore": 92,
-      "pushedAt": "2026-12-05T02:47:46Z",
+      "pushedAt": "2026-12-06T05:41:30Z",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Python",
-      "openIssues": 1794,
-      "forks": 3632
+      "openIssues": 1803,
+      "forks": 3636
     },
     {
       "id": "everos",
@@ -257,14 +257,14 @@
       ],
       "description": "自进化记忆 OS：超持久记忆、混合检索、跨任务技能复用，官方称节省 35.24% token，支持 DSH。",
       "summary": "主打省 token + 记忆复用，性价比取向的长期记忆方案。",
-      "stars": 12578,
+      "stars": 12582,
       "matchScore": 90,
-      "pushedAt": "2026-12-05T03:24:06Z",
+      "pushedAt": "2026-12-05T10:02:52Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "openIssues": 105,
-      "forks": 1140
+      "openIssues": 113,
+      "forks": 1142
     },
     {
       "id": "mem9",
@@ -319,7 +319,7 @@
       ],
       "description": "跨会话长期记忆 + 后台自我进化：五轨记忆、git 分支感知、回合内自我审查、技能自进化与技能管理器。",
       "summary": "纯插件实现的记忆 + 自进化，功能密度高。",
-      "stars": 949,
+      "stars": 950,
       "matchScore": 78,
       "pushedAt": "2026-10-29T14:45:44Z",
       "archived": false,
@@ -339,13 +339,13 @@
       ],
       "description": "三层记忆控制面：持久运行时上下文、可检索记忆。",
       "summary": "分层记忆治理思路清晰，omdsh 出品质量稳。",
-      "stars": 1201,
+      "stars": 1202,
       "matchScore": 74,
-      "pushedAt": "2026-12-05T02:13:17Z",
+      "pushedAt": "2026-12-06T02:17:09Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
-      "openIssues": 33,
+      "openIssues": 27,
       "forks": 87
     },
     {
@@ -379,14 +379,14 @@
       ],
       "description": "DeepSeek 原生终端 AI 编码 agent，围绕前缀缓存稳定性设计，可常驻运行。",
       "summary": "终端编码 agent，前缀缓存稳定是亮点，适合常驻开发。",
-      "stars": 36027,
+      "stars": 36018,
       "matchScore": 88,
       "pushedAt": "2026-11-12T08:30:31Z",
       "archived": true,
       "license": "MIT",
       "language": "Go",
       "openIssues": 738,
-      "forks": 2645
+      "forks": 2646
     },
     {
       "id": "dsh-tui",
@@ -399,16 +399,16 @@
       ],
       "description": "Claude Code 风终端界面：鲸鱼顶栏、实时状态、流式思考、双击 Esc 回滚、上下文进度 + TPS，npm 一键装。",
       "summary": "把 DSH 变成熟悉的 Claude Code 体验，官方公众号收录，终端党首选。",
-      "stars": 8700,
+      "stars": 8734,
       "matchScore": 90,
       "mustInstall": true,
       "mustInstallReason": "Claude Code 风终端界面，实时状态 + 流式思考 + 一键回滚，从 Claude Code 转过来零学习成本。",
-      "pushedAt": "2026-12-05T05:56:41Z",
+      "pushedAt": "2026-12-06T05:44:47Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
-      "openIssues": 81,
-      "forks": 408
+      "openIssues": 86,
+      "forks": 411
     },
     {
       "id": "dsh-tianshu-tui",
@@ -462,7 +462,7 @@
       ],
       "description": "给没有联网能力的模型补上网络搜索的桥接插件。",
       "summary": "联网搜索是信息型任务刚需，轻量易装，modlens 作者出品。",
-      "stars": 1073,
+      "stars": 1078,
       "matchScore": 82,
       "mustInstall": true,
       "mustInstallReason": "给模型补上联网搜索，查文档/新闻/资料不再靠旧知识。",
@@ -470,7 +470,7 @@
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
-      "openIssues": 1,
+      "openIssues": 2,
       "forks": 44
     },
     {
@@ -484,14 +484,14 @@
       ],
       "description": "AnySearch 网络搜索 provider 与高级搜索工具。",
       "summary": "可配置搜索源，搜索质量可控。",
-      "stars": 712,
+      "stars": 714,
       "matchScore": 76,
       "pushedAt": "2026-10-10T08:54:47Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
-      "openIssues": 5,
-      "forks": 18
+      "openIssues": 6,
+      "forks": 19
     },
     {
       "id": "last30days-skill-cn",
@@ -504,7 +504,7 @@
       ],
       "description": "自动搜索中国互联网 8 大主流平台近 30 天内容，综合分析生成有据可查的研究报告。",
       "summary": "中文情报调研利器，输出带引用的报告。",
-      "stars": 2330,
+      "stars": 2337,
       "matchScore": 86,
       "pushedAt": "2026-12-01T10:45:24Z",
       "archived": false,
@@ -544,13 +544,13 @@
       ],
       "description": "让 agent 使用你真实已登录的浏览器而不打断你：CLI + 扩展，浏览器自动化。",
       "summary": "复用真实登录态是亮点，省去模拟登录的麻烦，腾讯出品。",
-      "stars": 10931,
+      "stars": 10944,
       "matchScore": 86,
-      "pushedAt": "2026-12-04T19:03:39Z",
+      "pushedAt": "2026-12-05T08:50:11Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
-      "openIssues": 127,
+      "openIssues": 128,
       "forks": 816
     },
     {
@@ -564,14 +564,14 @@
       ],
       "description": "Chrome 侧边栏扩展，让 DSH 直接操控你的浏览器，无需视觉能力。",
       "summary": "侧边栏形态直观，无需视觉即可操控浏览器。",
-      "stars": 1188,
+      "stars": 1191,
       "matchScore": 78,
       "pushedAt": "2026-11-22T09:04:50Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
       "openIssues": 41,
-      "forks": 96
+      "forks": 98
     },
     {
       "id": "dsh-file",
@@ -606,14 +606,14 @@
       ],
       "description": "全球首个统一虚拟文件系统，为 AI agent 提供统一文件抽象。",
       "summary": "统一 VFS 思路前沿，适合多 agent/多存储场景。",
-      "stars": 3976,
+      "stars": 3995,
       "matchScore": 84,
-      "pushedAt": "2026-12-05T01:56:41Z",
+      "pushedAt": "2026-12-06T05:40:19Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "openIssues": 23,
-      "forks": 292
+      "openIssues": 21,
+      "forks": 293
     },
     {
       "id": "dsh-context",
@@ -626,14 +626,14 @@
       ],
       "description": "上下文可视化插件：Context 面板/浏览器 + 命令，透视上下文组成、演进、压缩与剪枝。",
       "summary": "把「上下文」可视化，帮你理解并控制 token 消耗。",
-      "stars": 5658,
+      "stars": 5666,
       "matchScore": 88,
-      "pushedAt": "2026-12-05T05:33:20Z",
+      "pushedAt": "2026-12-06T03:57:35Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "TypeScript",
       "openIssues": 2,
-      "forks": 264
+      "forks": 268
     },
     {
       "id": "dsh-at-file",
@@ -669,14 +669,14 @@
       ],
       "description": "开源 Claude Design 替代：原型、落地页、仪表盘、幻灯片、图片与视频，导出 HTML/PDF/PPTX/MP4。",
       "summary": "设计引擎标杆，产出真实文件，覆盖面极广。",
-      "stars": 111085,
+      "stars": 111198,
       "matchScore": 97,
-      "pushedAt": "2026-12-05T01:09:20Z",
+      "pushedAt": "2026-12-06T01:08:55Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "openIssues": 1532,
-      "forks": 12514
+      "openIssues": 1538,
+      "forks": 12524
     },
     {
       "id": "openpencil",
@@ -689,14 +689,14 @@
       ],
       "description": "全球首个开源 AI 原生矢量设计工具，支持并发 Agent Teams，Design-as-Code。",
       "summary": "矢量级可编辑设计，从原型到 UI 直接落地。",
-      "stars": 7444,
+      "stars": 7446,
       "matchScore": 92,
       "pushedAt": "2026-12-02T03:34:37Z",
       "archived": false,
       "license": "MIT",
       "language": "Rust",
       "openIssues": 28,
-      "forks": 644
+      "forks": 646
     },
     {
       "id": "superdesign-skill",
@@ -729,7 +729,7 @@
       ],
       "description": "在回复中内联渲染交互式 UI：布局、图表、表单、测验、Mermaid、3D 场景 + 动作事件回环。",
       "summary": "对话内嵌可交互组件，演示与数据可视化友好。",
-      "stars": 1106,
+      "stars": 1110,
       "matchScore": 84,
       "pushedAt": "2026-12-03T12:05:10Z",
       "archived": false,
@@ -749,14 +749,14 @@
       ],
       "description": "生成美观可验证的架构图、工作流、时序、数据流、生命周期图——自包含 HTML，带动效与导出。",
       "summary": "架构文档化利器，输出干净可验证。",
-      "stars": 103427,
+      "stars": 103916,
       "matchScore": 91,
-      "pushedAt": "2026-12-05T06:06:05Z",
+      "pushedAt": "2026-12-06T02:49:34Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "JavaScript",
-      "openIssues": 382,
-      "forks": 7063
+      "openIssues": 385,
+      "forks": 7108
     },
     {
       "id": "dsh-visualize",
@@ -789,7 +789,7 @@
       ],
       "description": "一个主题产出 Vox 风拼贴解说视频：Atlas Cloud + ffmpeg 端到端自动化。",
       "summary": "文本到成片全自动，内容创作利器。",
-      "stars": 3416,
+      "stars": 3440,
       "matchScore": 84,
       "pushedAt": "2026-10-05T16:15:11Z",
       "archived": false,
@@ -809,14 +809,14 @@
       ],
       "description": "直接在 DSH 对话中生成图像。",
       "summary": "对话内出图，轻量够用。",
-      "stars": 2005,
+      "stars": 2019,
       "matchScore": 72,
       "pushedAt": "2026-12-04T14:31:56Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "openIssues": 6,
-      "forks": 173
+      "openIssues": 7,
+      "forks": 176
     },
     {
       "id": "awesome-gpt-image-2",
@@ -829,14 +829,14 @@
       ],
       "description": "Prompt as Code：GPT-Image2 工业级提示词引擎与模板库，470+ 案例、20+ 模板，提炼为 Skills。",
       "summary": "提示词资产库，图像生成质量的关键在提示词。",
-      "stars": 36420,
+      "stars": 36434,
       "matchScore": 88,
       "pushedAt": "2026-11-23T15:59:40Z",
       "archived": false,
       "license": "MIT",
       "language": "JavaScript",
       "openIssues": 12,
-      "forks": 3441
+      "forks": 3444
     },
     {
       "id": "vibe-skills",
@@ -849,7 +849,7 @@
       ],
       "description": "通用技能：自动路由本地技能并智能编排 harness 工作流。",
       "summary": "技能自动路由 + 编排，减少手动指定技能的负担。",
-      "stars": 3858,
+      "stars": 3859,
       "matchScore": 85,
       "pushedAt": "2026-11-09T07:33:42Z",
       "archived": false,
@@ -930,7 +930,7 @@
       ],
       "description": "Agent OS：agent 自我变聪明，面试门控 + 分阶段评估 + 预算化进化循环，支持 13 种运行时。",
       "summary": "自进化闭环设计严谨，进阶用户的实验场。",
-      "stars": 6410,
+      "stars": 6411,
       "matchScore": 88,
       "pushedAt": "2026-12-02T19:25:36Z",
       "archived": false,
@@ -950,14 +950,14 @@
       ],
       "description": "DSH 任务看板插件。",
       "summary": "可视化任务看板，管理多任务进度。",
-      "stars": 3579,
+      "stars": 3580,
       "matchScore": 76,
       "pushedAt": "2026-12-03T09:43:31Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "JavaScript",
-      "openIssues": 38,
-      "forks": 514
+      "openIssues": 39,
+      "forks": 516
     },
     {
       "id": "dsh-workflow",
@@ -991,14 +991,14 @@
       ],
       "description": "AgentTeams 插件：多 agent 团队协作。",
       "summary": "多 agent 并行协作。",
-      "stars": 3209,
+      "stars": 3221,
       "matchScore": 78,
       "pushedAt": "2026-12-01T09:31:14Z",
       "archived": false,
       "license": "MIT",
       "language": "JavaScript",
-      "openIssues": 82,
-      "forks": 262
+      "openIssues": 84,
+      "forks": 263
     },
     {
       "id": "dsh-crew",
@@ -1033,11 +1033,11 @@
       "summary": "随时随地人机协作，多端任务管理。",
       "stars": 1201,
       "matchScore": 80,
-      "pushedAt": "2026-12-05T06:00:30Z",
+      "pushedAt": "2026-12-06T05:52:49Z",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Go",
-      "openIssues": 6,
+      "openIssues": 4,
       "forks": 86
     },
     {
@@ -1051,7 +1051,7 @@
       ],
       "description": "开放侧边栏底座：内置文件渲染编辑/终端/Git/子代理页面，支持三方扩展注册新页面。",
       "summary": "Web 端效率核心，终端 + Git + 子代理一站集成。",
-      "stars": 5430,
+      "stars": 5433,
       "matchScore": 90,
       "mustInstall": true,
       "mustInstallReason": "侧边栏底座一次补齐文件/终端/Git/子代理，Web 端效率翻倍。",
@@ -1059,8 +1059,8 @@
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
-      "openIssues": 253,
-      "forks": 550
+      "openIssues": 254,
+      "forks": 551
     },
     {
       "id": "dsh-web-ui",
@@ -1074,14 +1074,14 @@
       ],
       "description": "DSH Web UI 插件与皮肤合集：任务看板、Git 图、右侧面板、远程移动 UI、宠物、实时 token、皮肤中心。",
       "summary": "一揽子 UI 增强，按需开启。",
-      "stars": 10739,
+      "stars": 10747,
       "matchScore": 86,
-      "pushedAt": "2026-12-04T02:13:22Z",
+      "pushedAt": "2026-12-06T03:09:18Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "openIssues": 0,
-      "forks": 658
+      "openIssues": 1,
+      "forks": 657
     },
     {
       "id": "dsh-annotation",
@@ -1114,7 +1114,7 @@
       ],
       "description": "鲸鱼娘系列皮肤。",
       "summary": "颜值担当，DSH 社区热门皮肤。",
-      "stars": 3170,
+      "stars": 3171,
       "matchScore": 74,
       "pushedAt": "2026-12-01T04:48:13Z",
       "archived": false,
@@ -1175,9 +1175,9 @@
       ],
       "description": "一键安装 + 模型切换，覆盖 Claude Code / Codex / Grok / DSH / Kimi / Qwen 等十多种 CLI。",
       "summary": "多 CLI 统一模型切换，多工具用户省心。",
-      "stars": 3609,
+      "stars": 3608,
       "matchScore": 84,
-      "pushedAt": "2026-12-05T01:02:07Z",
+      "pushedAt": "2026-12-06T03:17:23Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
@@ -1195,14 +1195,14 @@
       ],
       "description": "把 ChatGPT(Codex)、Claude、Grok(X) 订阅复用为 DSH 的 LLM provider。",
       "summary": "已有订阅不浪费，复用为 DSH 后端。",
-      "stars": 659,
+      "stars": 661,
       "matchScore": 78,
       "pushedAt": "2026-12-03T08:03:36Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
       "openIssues": 24,
-      "forks": 126
+      "forks": 127
     },
     {
       "id": "tokenbank",
@@ -1217,7 +1217,7 @@
       "summary": "统一网关，成本与供应商管理。",
       "stars": 111,
       "matchScore": 72,
-      "pushedAt": "2026-12-05T05:16:43Z",
+      "pushedAt": "2026-12-05T16:04:25Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "JavaScript",
@@ -1235,14 +1235,14 @@
       ],
       "description": "把 IM 机器人接入 DSH：飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord、WhatsApp。",
       "summary": "把 agent 搬进聊天软件，随时指挥。",
-      "stars": 3986,
+      "stars": 3990,
       "matchScore": 80,
-      "pushedAt": "2026-12-02T20:37:53Z",
+      "pushedAt": "2026-12-05T10:09:34Z",
       "archived": false,
       "license": "MIT",
       "language": "JavaScript",
-      "openIssues": 185,
-      "forks": 429
+      "openIssues": 176,
+      "forks": 430
     },
     {
       "id": "dsh-qqbot",
@@ -1255,13 +1255,13 @@
       ],
       "description": "让 QQ Bot 接入 DSH 的官方插件。",
       "summary": "QQ 官方接入，国内用户友好。",
-      "stars": 649,
+      "stars": 650,
       "matchScore": 74,
       "pushedAt": "2026-12-05T05:45:19Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
-      "openIssues": 50,
+      "openIssues": 39,
       "forks": 81
     },
     {
@@ -1277,7 +1277,7 @@
       "summary": "给 agent 一个随时可用的后端，腾讯云生态。",
       "stars": 1177,
       "matchScore": 82,
-      "pushedAt": "2026-12-04T13:01:17Z",
+      "pushedAt": "2026-12-05T11:01:45Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
@@ -1315,14 +1315,14 @@
       ],
       "description": "AI agent 开源杀毒：运行时拦截危险工具、密钥访问、提示注入、恶意包、MCP、插件与技能。",
       "summary": "装第三方插件前的安全兜底，强烈建议搭配使用。",
-      "stars": 1138,
+      "stars": 1141,
       "matchScore": 86,
-      "pushedAt": "2026-12-05T06:04:48Z",
+      "pushedAt": "2026-12-06T05:53:58Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
-      "openIssues": 90,
-      "forks": 298
+      "openIssues": 96,
+      "forks": 303
     },
     {
       "id": "api-relay-audit",
@@ -1362,7 +1362,7 @@
       "license": null,
       "language": "JavaScript",
       "openIssues": 0,
-      "forks": 207
+      "forks": 208
     },
     {
       "id": "dsh-market",
@@ -1375,16 +1375,16 @@
       ],
       "description": "DSH 内置插件市场：浏览、搜索、一键安装。",
       "summary": "可视化插件市场，新手装插件的第一站。",
-      "stars": 14179,
+      "stars": 14228,
       "matchScore": 88,
       "mustInstall": true,
       "mustInstallReason": "插件市场入口，可视化搜索与一键安装，装其他插件都从这里开始。",
-      "pushedAt": "2026-12-04T20:08:51Z",
+      "pushedAt": "2026-12-05T20:13:53Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
       "openIssues": 21,
-      "forks": 557
+      "forks": 560
     },
     {
       "id": "dsh-fish",
@@ -1417,14 +1417,14 @@
       ],
       "description": "DSH 插件精选列表（社区维护的目录）。",
       "summary": "人工策展的高质量目录，发现好插件的权威来源。",
-      "stars": 26211,
+      "stars": 26265,
       "matchScore": 80,
       "pushedAt": "2026-12-04T22:50:11Z",
       "archived": false,
       "license": "CC0-1.0",
       "language": "JavaScript",
-      "openIssues": 476,
-      "forks": 10619
+      "openIssues": 623,
+      "forks": 10695
     },
     {
       "id": "awesome-dsh-plugins",
@@ -1437,14 +1437,14 @@
       ],
       "description": "插件雷达与精选榜：多路自动发现 9000+ 候选，容器真实安装路径运行级实测（四档判定），精选 Top 50。",
       "summary": "带「实测」判定的榜单，可信度高。",
-      "stars": 1512,
+      "stars": 1510,
       "matchScore": 82,
-      "pushedAt": "2026-12-05T03:07:49Z",
+      "pushedAt": "2026-12-06T02:48:29Z",
       "archived": false,
       "license": "MIT",
       "language": "Python",
       "openIssues": 67,
-      "forks": 220
+      "forks": 219
     },
     {
       "id": "dsh-plugins-marketplace",
@@ -1459,7 +1459,7 @@
       "summary": "GUI 内插件市场备选。",
       "stars": 212,
       "matchScore": 74,
-      "pushedAt": "2026-12-05T03:22:17Z",
+      "pushedAt": "2026-12-06T04:26:36Z",
       "archived": false,
       "license": "MIT",
       "language": "JavaScript",
@@ -1497,13 +1497,13 @@
       ],
       "description": "DSH 插件生态的现代化桌面端解决方案，万物皆插件，桌面本身也是插件。",
       "summary": "桌面化体验，不想用命令行的首选。",
-      "stars": 37311,
+      "stars": 37342,
       "matchScore": 88,
-      "pushedAt": "2026-12-04T10:20:36Z",
+      "pushedAt": "2026-12-06T01:38:11Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
-      "openIssues": 414,
+      "openIssues": 404,
       "forks": 1682
     },
     {
@@ -1517,7 +1517,7 @@
       ],
       "description": "DeepSeek Harness 桌面端（lencx 出品，MacGPT 作者）。",
       "summary": "作者口碑好，桌面端精品。",
-      "stars": 707,
+      "stars": 706,
       "matchScore": 76,
       "pushedAt": "2026-11-21T16:28:25Z",
       "archived": false,
@@ -1537,14 +1537,14 @@
       ],
       "description": "把 DSH 装进口袋：电脑跑 dsh web，手机扫码即同步访问（局域网 + 公网，实时同屏）。",
       "summary": "手机远程掌控 agent，移动办公。",
-      "stars": 3247,
+      "stars": 3254,
       "matchScore": 78,
       "pushedAt": "2026-11-22T07:45:46Z",
       "archived": false,
       "license": "GPL-2.0",
       "language": "JavaScript",
       "openIssues": 15,
-      "forks": 135
+      "forks": 136
     },
     {
       "id": "dsh-launcher",
@@ -1577,7 +1577,7 @@
       ],
       "description": "动画宠物公开画廊，兼容 Codex / Claude Code / DSH 等。",
       "summary": "桌宠画廊，挑一只陪你写代码。",
-      "stars": 4403,
+      "stars": 4404,
       "matchScore": 74,
       "pushedAt": "2026-12-01T12:12:19Z",
       "archived": false,
@@ -1617,14 +1617,14 @@
       ],
       "description": "一行命令安装现成宠物（28 个透明动画），或用 AI 视频自造专属宠物。",
       "summary": "即装即用 + 可自造，趣味性高。",
-      "stars": 7026,
+      "stars": 7053,
       "matchScore": 72,
-      "pushedAt": "2026-12-05T04:46:02Z",
+      "pushedAt": "2026-12-05T06:22:20Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
-      "openIssues": 2,
-      "forks": 660
+      "openIssues": 4,
+      "forks": 665
     },
     {
       "id": "whale-girl",
@@ -1637,7 +1637,7 @@
       ],
       "description": "DSH Web GUI 桌面宠物（QQ 宠物形态）：右下角悬浮、可拖拽/投喂/玩耍。",
       "summary": "怀旧 QQ 宠物情怀，陪伴感强。",
-      "stars": 421,
+      "stars": 422,
       "matchScore": 70,
       "pushedAt": "2026-10-30T13:15:27Z",
       "archived": false,
@@ -1677,14 +1677,14 @@
       ],
       "description": "Harness 工程入门教程，从 0 到 1。",
       "summary": "系统入门 DSH 的首选教程。",
-      "stars": 26850,
+      "stars": 26924,
       "matchScore": 84,
       "pushedAt": "2026-11-24T07:42:47Z",
       "archived": false,
       "license": "MIT",
       "language": "TypeScript",
       "openIssues": 19,
-      "forks": 3088
+      "forks": 3111
     },
     {
       "id": "dsh-handbook",
@@ -1719,12 +1719,12 @@
       "summary": "原理 + 实践结合的学习导航。",
       "stars": 416,
       "matchScore": 74,
-      "pushedAt": "2026-12-04T22:40:01Z",
+      "pushedAt": "2026-12-05T11:23:49Z",
       "archived": false,
       "license": null,
       "language": "JavaScript",
-      "openIssues": 65,
-      "forks": 30
+      "openIssues": 66,
+      "forks": 31
     },
     {
       "id": "hello-dsh",
@@ -1737,7 +1737,7 @@
       ],
       "description": "零基础插件开发教程（含 22 个中文技能实例）。",
       "summary": "想自己写插件？从这 22 个实例入门。",
-      "stars": 111,
+      "stars": 112,
       "matchScore": 76,
       "pushedAt": "2026-09-14T17:39:49Z",
       "archived": false,
@@ -1764,7 +1764,7 @@
       "language": "JavaScript",
       "pushedAt": "2026-09-18T23:10:58Z",
       "archived": false,
-      "forks": 199,
+      "forks": 200,
       "openIssues": 181
     },
     {
@@ -1779,14 +1779,14 @@
       ],
       "description": "DeepSeek Harness（DSH）Web 插件聚合生态包 · 一切皆插件，创意工坊分发（dsh-market.com）",
       "summary": "Web 插件聚合生态包，创意工坊分发",
-      "stars": 10739,
+      "stars": 10747,
       "matchScore": 81,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T02:13:22Z",
+      "pushedAt": "2026-12-06T03:09:18Z",
       "archived": false,
-      "forks": 658,
-      "openIssues": 0
+      "forks": 657,
+      "openIssues": 1
     },
     {
       "id": "dsh-anchored-standard",
@@ -1819,14 +1819,14 @@
       ],
       "description": "本地私有、开源的自进化跨平台 AI 内容发现 Agent：先理解你，再主动从 B站、小红书、抖音、YouTube、X、知乎、Reddit、微博等平台与开放 Web 寻找内容。（支持 deepseek harness 插件） | Local-first open-source cross-platform AI content discovery agent: understands you, then proactively finds content across Bilibili, Xiaohongshu, Douyin, YouTube, X, Zhihu, Reddit, Weibo and the open web.（support deepseek harness plugin）",
       "summary": "本地自进化内容发现，多平台主动找内容",
-      "stars": 3874,
+      "stars": 3879,
       "matchScore": 80,
       "license": "MIT",
       "language": "Python",
       "pushedAt": "2026-12-05T04:33:19Z",
       "archived": false,
-      "forks": 215,
-      "openIssues": 24
+      "forks": 216,
+      "openIssues": 25
     },
     {
       "id": "deepseek-balance-whale-widget",
@@ -1840,14 +1840,14 @@
       ],
       "description": "DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装",
       "summary": "余额盯盘小鲸鱼，拖拽吸附",
-      "stars": 7542,
+      "stars": 7556,
       "matchScore": 79,
       "license": "MIT",
       "language": "JavaScript",
       "pushedAt": "2026-10-11T12:25:55Z",
       "archived": false,
-      "forks": 255,
-      "openIssues": 185
+      "forks": 257,
+      "openIssues": 187
     },
     {
       "id": "working-activity",
@@ -1880,7 +1880,7 @@
       ],
       "description": "Local-first AI agent runtime with sandboxed sessions, MCP tools, memory, credentials, audit/replay, and a built-in console. Run OpenAI, Anthropic, MiniMax, DeepSeek V4, and OpenAI-compatible models on your infrastructure.",
       "summary": "本地优先运行时，沙箱会话+MCP",
-      "stars": 642,
+      "stars": 644,
       "matchScore": 78,
       "license": "Apache-2.0",
       "language": "TypeScript",
@@ -1904,7 +1904,7 @@
       "matchScore": 78,
       "license": "MIT",
       "language": "JavaScript",
-      "pushedAt": "2026-12-04T23:24:50Z",
+      "pushedAt": "2026-12-05T22:44:44Z",
       "archived": false,
       "forks": 23,
       "openIssues": 3
@@ -1940,7 +1940,7 @@
       ],
       "description": "LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime.",
       "summary": "图结构持久记忆，跨会话召回",
-      "stars": 757,
+      "stars": 759,
       "matchScore": 78,
       "license": "Apache-2.0",
       "language": "Go",
@@ -1960,13 +1960,13 @@
       ],
       "description": "DeepSeek Harness 零代码桌面端｜一键启动，支持 Windows 与 macOS；内置插件发现、热点插件推送、一键安装与管理、AI 智能推荐和视觉增强。",
       "summary": "零代码桌面端，一键启动",
-      "stars": 736,
+      "stars": 738,
       "matchScore": 78,
       "license": "MIT",
       "language": "TypeScript",
       "pushedAt": "2026-09-01T03:15:24Z",
       "archived": false,
-      "forks": 83,
+      "forks": 84,
       "openIssues": 3
     },
     {
@@ -1984,10 +1984,10 @@
       "matchScore": 78,
       "license": "NOASSERTION",
       "language": "Python",
-      "pushedAt": "2026-12-04T07:56:41Z",
+      "pushedAt": "2026-12-06T01:37:58Z",
       "archived": false,
       "forks": 47,
-      "openIssues": 52
+      "openIssues": 53
     },
     {
       "id": "deepseek-design",
@@ -2000,13 +2000,13 @@
       ],
       "description": "DeepSeek Harness 可编辑设计系统：AI 生成、可视化编辑、模板市场与 PPT｜Native Design & PPT Studio for DeepSeek Harness.",
       "summary": "可编辑设计系统，AI 生成+模板+PPT",
-      "stars": 2168,
+      "stars": 2181,
       "matchScore": 78,
       "license": "NOASSERTION",
       "language": "HTML",
       "pushedAt": "2026-11-28T03:42:30Z",
       "archived": false,
-      "forks": 119,
+      "forks": 120,
       "openIssues": 8
     },
     {
@@ -2044,10 +2044,10 @@
       "matchScore": 78,
       "license": "AGPL-3.0",
       "language": "TypeScript",
-      "pushedAt": "2026-12-05T05:11:52Z",
+      "pushedAt": "2026-12-05T07:06:43Z",
       "archived": false,
-      "forks": 66,
-      "openIssues": 23
+      "forks": 67,
+      "openIssues": 24
     },
     {
       "id": "easyeda-agent",
@@ -2060,13 +2060,13 @@
       ],
       "description": "嘉立创EDA专业版(EasyEDA Pro)自动化：给 AI harness 装上画板的「手」—— 一套 typed 原理图/PCB 动作，CLI / Agent Skill / stdio MCP 三形态融合接入。承接嘉立创「不以卖板赚钱，以培养中国工程师为己任」 | EasyEDA Pro automation: the hands of your AI harness — typed schematic/PCB actions via CLI, Agent Skill and stdio MCP.",
       "summary": "嘉立创 EDA 自动化画板",
-      "stars": 1413,
+      "stars": 1428,
       "matchScore": 77,
       "license": "NOASSERTION",
       "language": "Go",
-      "pushedAt": "2026-12-04T09:13:46Z",
+      "pushedAt": "2026-12-05T13:09:19Z",
       "archived": false,
-      "forks": 149,
+      "forks": 154,
       "openIssues": 4
     },
     {
@@ -2080,7 +2080,7 @@
       ],
       "description": " 一套 DSH runtime，Desktop、Web 与 TUI 三种开发体验。",
       "summary": "一套 runtime，Desktop/Web/TUI 三态",
-      "stars": 327,
+      "stars": 326,
       "matchScore": 77,
       "license": "MIT",
       "language": "TypeScript",
@@ -2120,7 +2120,7 @@
       ],
       "description": "Desktop-native BigFish companion for DeepSeek Harness — real Agent status, always on top on Windows.",
       "summary": "桌面大肥鱼伴侣，状态常驻",
-      "stars": 640,
+      "stars": 641,
       "matchScore": 77,
       "license": "MIT",
       "language": "JavaScript",
@@ -2160,14 +2160,14 @@
       ],
       "description": "dsh 安卓壳 APK——WebView UI + 内嵌 Termux 运行时快照（解压即跑），为dsh本地运行设计的高性能方案",
       "summary": "安卓壳 APK，内嵌 Termux",
-      "stars": 1175,
+      "stars": 1180,
       "matchScore": 77,
       "license": "MIT",
       "language": "Kotlin",
-      "pushedAt": "2026-12-03T14:56:01Z",
+      "pushedAt": "2026-12-06T02:11:42Z",
       "archived": false,
-      "forks": 132,
-      "openIssues": 0
+      "forks": 133,
+      "openIssues": 7
     },
     {
       "id": "dsh-synapse",
@@ -2180,13 +2180,13 @@
       ],
       "description": "A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.",
       "summary": "可视化非线性对话工作区",
-      "stars": 1088,
+      "stars": 1112,
       "matchScore": 77,
       "license": "MIT",
       "language": "JavaScript",
       "pushedAt": "2026-11-29T17:48:09Z",
       "archived": false,
-      "forks": 86,
+      "forks": 89,
       "openIssues": 47
     },
     {
@@ -2200,7 +2200,7 @@
       ],
       "description": "WebGPU ocean skin for DeepSeek Harness — DSH plugin, Harness-only Chrome/Edge extension, static installer, and native integration.",
       "summary": "WebGPU 海洋皮肤",
-      "stars": 395,
+      "stars": 396,
       "matchScore": 77,
       "license": "MIT",
       "language": "JavaScript",
@@ -2220,14 +2220,14 @@
       ],
       "description": "DeepSeek Harness session cost meter plugin: session/daily cost, budget, history, OpenCode Go quota, official & custom-provider balance, Codex-like token heatmap, peak/off-peak pricing with pre-switch popup & system-notification alerts, official price sync, 90+ model pricing catalog, Coding Plan quota queries (7 vendors), bilingual zh/en UI",
       "summary": "会话/每日成本计量",
-      "stars": 798,
+      "stars": 800,
       "matchScore": 77,
       "license": "MIT",
       "language": "JavaScript",
       "pushedAt": "2026-12-04T11:05:32Z",
       "archived": false,
-      "forks": 73,
-      "openIssues": 0
+      "forks": 74,
+      "openIssues": 2
     },
     {
       "id": "dsh-wallpaper-engine",
@@ -2240,14 +2240,14 @@
       ],
       "description": "把本机 Wallpaper Engine 的壁纸变成 DSH 网页界面的背景：Video 动态播放、Web 以 iframe 加载、Scene 壁纸提取主纹理作为静态帧；iOS 液态玻璃设置窗口（配色 / 玻璃颜色 / 透明度）、内容分级与类型过滤、自定义壁纸上传、紧凑 CD 架布局、黑胶唱片展示、隐藏 / 恢复、倍速 / 翻转与自动轮播。感谢 Jerry 维护 macOS 版。",
       "summary": "Wallpaper Engine 壁纸做背景",
-      "stars": 8855,
+      "stars": 8941,
       "matchScore": 77,
       "license": "MIT",
       "language": "JavaScript",
-      "pushedAt": "2026-12-04T13:47:47Z",
+      "pushedAt": "2026-12-06T05:52:04Z",
       "archived": false,
-      "forks": 132,
-      "openIssues": 17
+      "forks": 133,
+      "openIssues": 15
     },
     {
       "id": "oh-story-dsh",
@@ -2266,8 +2266,8 @@
       "language": "JavaScript",
       "pushedAt": "2026-12-04T06:05:28Z",
       "archived": false,
-      "forks": 123,
-      "openIssues": 21
+      "forks": 124,
+      "openIssues": 22
     },
     {
       "id": "pi2dsh",
@@ -2320,7 +2320,7 @@
       ],
       "description": "The DeepSeek Harness plugin for OpenPencil — preview, inspect, and edit real .op documents inside a conversation.",
       "summary": "OpenPencil 插件，预览编辑 .op",
-      "stars": 271,
+      "stars": 272,
       "matchScore": 77,
       "license": "MIT",
       "language": "TypeScript",
@@ -2380,14 +2380,14 @@
       ],
       "description": "DeepSeek Harness 移动端适配与安全访问插件，支持局域网、远程连接、Android App 和手机浏览器。",
       "summary": "移动端适配与安全访问",
-      "stars": 1053,
+      "stars": 1062,
       "matchScore": 76,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T18:28:47Z",
+      "pushedAt": "2026-12-06T04:30:24Z",
       "archived": false,
       "forks": 81,
-      "openIssues": 25
+      "openIssues": 20
     },
     {
       "id": "dsh-liang-skin",
@@ -2400,7 +2400,7 @@
       ],
       "description": "DeepSeek Harness 滑动变阻器皮肤",
       "summary": "滑动变阻器皮肤",
-      "stars": 425,
+      "stars": 426,
       "matchScore": 76,
       "license": null,
       "language": "TypeScript",
@@ -2466,7 +2466,7 @@
       "language": "JavaScript",
       "pushedAt": "2026-11-25T03:19:12Z",
       "archived": false,
-      "forks": 41,
+      "forks": 42,
       "openIssues": 5
     },
     {
@@ -2604,10 +2604,10 @@
       "matchScore": 76,
       "license": "MIT",
       "language": "JavaScript",
-      "pushedAt": "2026-12-03T00:44:34Z",
+      "pushedAt": "2026-12-06T01:30:11Z",
       "archived": false,
       "forks": 26,
-      "openIssues": 6
+      "openIssues": 7
     },
     {
       "id": "dsh-taskboard",
@@ -2660,7 +2660,7 @@
       ],
       "description": "DeepSeek Harness plugin for Android — build, run, and interact with a live emulator or USB device stream inside a conversation, driven entirely through adb.",
       "summary": "Android 构建运行交互",
-      "stars": 377,
+      "stars": 378,
       "matchScore": 76,
       "license": "MIT",
       "language": "TypeScript",
@@ -2680,14 +2680,14 @@
       ],
       "description": "Import 14+ external agent chat histories (Claude Code, Codex, ChatGPT, Cursor, Gemini, Reasonix, opencode, ZCode, Grok Build, OpenClaw, Pi, Hermes, Kimi CLI, DSH) into DeepSeek Harness as resumable sessions — full-fidelity, reverse export/sync, bundle backup. | 从 Claude Code、Codex、Reasonix 等 Agent 工具导入历史消息到 DeepSeek Harness 并继续对话。",
       "summary": "导入 14+ 外部 agent 对话",
-      "stars": 340,
+      "stars": 341,
       "matchScore": 76,
       "license": "MIT",
       "language": "JavaScript",
-      "pushedAt": "2026-12-04T16:27:02Z",
+      "pushedAt": "2026-12-06T04:30:54Z",
       "archived": false,
       "forks": 54,
-      "openIssues": 1
+      "openIssues": 0
     },
     {
       "id": "dsh-univer-office",
@@ -2700,13 +2700,13 @@
       ],
       "description": "Preview, create, edit office spreadsheets, docs & slides inside DeepSeek Harness. Power by Univer.",
       "summary": "对话内预览编辑办公文档",
-      "stars": 782,
+      "stars": 785,
       "matchScore": 76,
       "license": "Apache-2.0",
       "language": "TypeScript",
       "pushedAt": "2026-11-26T13:41:56Z",
       "archived": false,
-      "forks": 67,
+      "forks": 68,
       "openIssues": 9
     },
     {
@@ -2740,7 +2740,7 @@
       ],
       "description": "DSH Web UI plugin: skill and MCP management（Web界面的skill/MCP管理工具）",
       "summary": "Web 界面技能/MCP 管理",
-      "stars": 297,
+      "stars": 296,
       "matchScore": 76,
       "license": "MIT",
       "language": "JavaScript",
@@ -2784,7 +2784,7 @@
       "matchScore": 76,
       "license": "MIT",
       "language": "TypeScript",
-      "pushedAt": "2026-11-19T05:56:55Z",
+      "pushedAt": "2026-12-06T04:04:57Z",
       "archived": false,
       "forks": 12,
       "openIssues": 1
@@ -2820,11 +2820,11 @@
       ],
       "description": "Unofficial DeepSeek Harness LLM provider plugin for Command Code: live model catalog, reasoning-effort support, Models-page card. Ported from pi-commandcode-provider.",
       "summary": "Command Code 模型供应商",
-      "stars": 500,
+      "stars": 501,
       "matchScore": 76,
       "license": "MIT",
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T00:30:52Z",
+      "pushedAt": "2026-12-06T04:33:50Z",
       "archived": false,
       "forks": 38,
       "openIssues": 10
@@ -2864,7 +2864,7 @@
       "matchScore": 76,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "pushedAt": "2026-12-01T12:15:23Z",
+      "pushedAt": "2026-12-06T04:10:46Z",
       "archived": false,
       "forks": 10,
       "openIssues": 4
@@ -2900,11 +2900,11 @@
       ],
       "description": "DeepSeek Harness skin market 皮肤市场 已收录200+DSH 皮肤 完善评分系统加人工审核，有便捷的社区收录入口；有在线页面方便在线浏览，也有插件方便管理本地皮肤",
       "summary": "皮肤市场，200+ 皮肤",
-      "stars": 353,
+      "stars": 354,
       "matchScore": 76,
       "license": "MIT",
       "language": "TypeScript",
-      "pushedAt": "2026-12-05T00:28:47Z",
+      "pushedAt": "2026-12-05T22:50:57Z",
       "archived": false,
       "forks": 48,
       "openIssues": 0
@@ -3000,7 +3000,7 @@
       ],
       "description": "A macOS-only native account-pool and provider plugin for DeepSeek Harness.",
       "summary": "macOS 账号池与供应商",
-      "stars": 79,
+      "stars": 80,
       "matchScore": 76,
       "license": "MIT",
       "language": "JavaScript",
@@ -3060,13 +3060,13 @@
       ],
       "description": "Complete reverse-skill (85 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
       "summary": "逆向技能集 85 个 SKILL.md",
-      "stars": 496,
+      "stars": 514,
       "matchScore": 76,
       "license": "MIT",
       "language": "PowerShell",
       "pushedAt": "2026-11-14T12:07:49Z",
       "archived": false,
-      "forks": 81,
+      "forks": 89,
       "openIssues": 17
     },
     {
@@ -3100,14 +3100,14 @@
       ],
       "description": "基于 DeepSeek Harness 插件机制的多端远程访问方案，让桌面端与 Android 端安全连接并操作远程 Harness。（A multi-device remote access solution built on the DeepSeek Harness plugin system, enabling desktop and Android clients to securely connect to and operate a remote Harness.）",
       "summary": "多端远程访问方案",
-      "stars": 4226,
+      "stars": 4264,
       "matchScore": 76,
       "license": "MIT",
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T21:47:46Z",
+      "pushedAt": "2026-12-06T05:32:59Z",
       "archived": false,
-      "forks": 313,
-      "openIssues": 60
+      "forks": 318,
+      "openIssues": 43
     },
     {
       "id": "dsh-plugin-hub",
@@ -3120,11 +3120,11 @@
       ],
       "description": "DeepSeek Harness (DSH) 插件管理面板：一键启用/停用插件 + GitHub dsh-plugin 插件市场，带插件详情与一键安装 | Plugin manager & marketplace for DeepSeek Harness",
       "summary": "插件管理面板，一键启停",
-      "stars": 138,
+      "stars": 139,
       "matchScore": 76,
       "license": "MIT",
       "language": "JavaScript",
-      "pushedAt": "2026-12-04T22:26:56Z",
+      "pushedAt": "2026-12-05T22:15:54Z",
       "archived": false,
       "forks": 8,
       "openIssues": 2
@@ -3184,7 +3184,7 @@
       "matchScore": 75,
       "license": "MIT",
       "language": "TypeScript",
-      "pushedAt": "2026-12-05T00:16:16Z",
+      "pushedAt": "2026-12-05T23:39:40Z",
       "archived": false,
       "forks": 5,
       "openIssues": 6
@@ -3324,7 +3324,7 @@
       "matchScore": 75,
       "license": "MIT",
       "language": "JavaScript",
-      "pushedAt": "2026-12-04T09:02:26Z",
+      "pushedAt": "2026-12-05T12:02:15Z",
       "archived": false,
       "forks": 7,
       "openIssues": 2
@@ -3384,7 +3384,7 @@
       "matchScore": 75,
       "license": "Apache-2.0",
       "language": "JavaScript",
-      "pushedAt": "2026-12-01T12:11:43Z",
+      "pushedAt": "2026-12-06T03:09:11Z",
       "archived": false,
       "forks": 4,
       "openIssues": 4
@@ -3460,7 +3460,7 @@
       ],
       "description": "DSH Web内目前最无感的消息撤回、重编辑插件，原版体验，兼容性强，功能简单可开关，设置丰富，现代化轻量ui框架。The most seamless message recall & re-edit plugin for DSH Web — native experience, strong compatibility, simple toggles, rich settings, modern lightweight UI. DSH Web で最もシームレスなメッセージ撤回・再編集プラグイン——ネイティブ体験、高い互換性、シンプルなトグル、充実した設定、モダンで軽量な UI。",
       "summary": "消息撤回重编辑",
-      "stars": 139,
+      "stars": 141,
       "matchScore": 75,
       "license": "MIT",
       "language": "JavaScript",
@@ -3520,14 +3520,14 @@
       ],
       "description": "Free web search provider for DeepSeek Harness - DuckDuckGo backend, no API key needed",
       "summary": "DuckDuckGo 免费搜索",
-      "stars": 1919,
+      "stars": 1934,
       "matchScore": 75,
       "license": "MIT",
       "language": "JavaScript",
-      "pushedAt": "2026-12-04T19:08:42Z",
+      "pushedAt": "2026-12-05T19:29:36Z",
       "archived": false,
-      "forks": 81,
-      "openIssues": 5
+      "forks": 82,
+      "openIssues": 6
     },
     {
       "id": "dsh-balance-plugin",
@@ -3604,7 +3604,7 @@
       "matchScore": 75,
       "license": "MIT",
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T13:55:28Z",
+      "pushedAt": "2026-12-05T15:30:18Z",
       "archived": false,
       "forks": 41,
       "openIssues": 2
@@ -3624,10 +3624,10 @@
       "matchScore": 75,
       "license": "MIT",
       "language": "TypeScript",
-      "pushedAt": "2026-12-05T05:58:05Z",
+      "pushedAt": "2026-12-06T05:53:39Z",
       "archived": false,
       "forks": 5,
-      "openIssues": 5
+      "openIssues": 12
     },
     {
       "id": "dsh-meme",
@@ -3647,7 +3647,7 @@
       "pushedAt": "2026-11-26T09:26:04Z",
       "archived": false,
       "forks": 13,
-      "openIssues": 3
+      "openIssues": 4
     },
     {
       "id": "dsh-openbiliclaw",
@@ -3680,14 +3680,14 @@
       ],
       "description": "A DeepSeek Harness (dsh) web plugin that replaces the \"Deep diving…\" turn-status label with phase-aware, typewriter-animated, rainbow-gradient phrases — all configurable from a JSON file.",
       "summary": "状态栏文字轮换",
-      "stars": 240,
+      "stars": 241,
       "matchScore": 75,
       "license": "MIT",
       "language": "JavaScript",
-      "pushedAt": "2026-12-05T03:08:14Z",
+      "pushedAt": "2026-12-05T19:15:01Z",
       "archived": false,
       "forks": 7,
-      "openIssues": 6
+      "openIssues": 8
     },
     {
       "id": "dsh-desktop-hub",
@@ -3800,7 +3800,7 @@
       ],
       "description": "DeepSeek Harness (DSH) 插件：✨ 提示词一键增强 + 💬 语音识别（说完自动停·云端/本地双引擎）· 附 🔁 服务异常一键重启",
       "summary": "提示词增强+语音识别",
-      "stars": 137,
+      "stars": 138,
       "matchScore": 75,
       "license": "Apache-2.0",
       "language": "JavaScript",
@@ -3860,7 +3860,7 @@
       ],
       "description": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
       "summary": "项目工作台，侧边栏",
-      "stars": 916,
+      "stars": 918,
       "matchScore": 75,
       "license": "MIT",
       "language": "JavaScript",
@@ -3964,7 +3964,7 @@
       "matchScore": 75,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "pushedAt": "2026-12-01T12:35:20Z",
+      "pushedAt": "2026-12-06T04:15:05Z",
       "archived": false,
       "forks": 9,
       "openIssues": 4
@@ -3980,7 +3980,7 @@
       ],
       "description": "Lark/Feishu IM bot channel for DeepSeek Harness | 飞书 DeepSeek Harness （DSH）插件",
       "summary": "飞书 IM 机器人通道",
-      "stars": 62,
+      "stars": 63,
       "matchScore": 75,
       "license": "BSD-3-Clause",
       "language": "TypeScript",
@@ -4000,14 +4000,14 @@
       ],
       "description": "DeepSeek Harness Tauri 桌面版 | Only 5mb installer, zero environment setup, preset plugins, Windows / macOS / Linux.",
       "summary": "Tauri 桌面版，5MB 安装包零环境",
-      "stars": 3800,
+      "stars": 3809,
       "matchScore": 72,
       "license": "MIT",
       "language": "Rust",
-      "pushedAt": "2026-12-05T05:58:58Z",
+      "pushedAt": "2026-12-06T04:21:39Z",
       "archived": false,
       "forks": 253,
-      "openIssues": 28
+      "openIssues": 21
     },
     {
       "id": "fsmargoo-dsh-at-file",
@@ -4046,7 +4046,7 @@
       "language": "JavaScript",
       "pushedAt": "2026-08-15T15:58:22Z",
       "archived": false,
-      "forks": 2,
+      "forks": 1,
       "openIssues": 4
     },
     {
@@ -4060,14 +4060,14 @@
       ],
       "description": "DSH桌面端，支持主题和背景图等多种个性化配置。Electron desktop shell for DeepSeek Harness web UI",
       "summary": "Electron 桌面壳，主题背景可配",
-      "stars": 212,
+      "stars": 213,
       "matchScore": 72,
       "license": "MIT",
       "language": "JavaScript",
-      "pushedAt": "2026-12-05T06:03:45Z",
+      "pushedAt": "2026-12-06T05:47:04Z",
       "archived": false,
       "forks": 9,
-      "openIssues": 1
+      "openIssues": 0
     },
     {
       "id": "bruc3van-dsh-desktop",
@@ -4084,7 +4084,7 @@
       "matchScore": 72,
       "license": "Apache-2.0",
       "language": "JavaScript",
-      "pushedAt": "2026-12-04T17:30:43Z",
+      "pushedAt": "2026-12-06T03:33:46Z",
       "archived": false,
       "forks": 18,
       "openIssues": 0
@@ -4100,14 +4100,14 @@
       ],
       "description": "DeepSeek Harness 插件市场 · 持续收录 1500+ DSH 插件：中文搜索 + 实用五维评分 + 一键安装。Web 版与 DSH 侧边栏插件双形态。Plugin marketplace for DeepSeek Harness: 1500+ plugins, Chinese search, 5-dim scoring, one-click install.",
       "summary": "1500+ 插件市场，五维评分",
-      "stars": 226,
+      "stars": 227,
       "matchScore": 72,
       "license": "NOASSERTION",
       "language": "TypeScript",
-      "pushedAt": "2026-12-05T01:53:27Z",
+      "pushedAt": "2026-12-06T03:19:17Z",
       "archived": false,
       "forks": 13,
-      "openIssues": 1
+      "openIssues": 2
     },
     {
       "id": "voyager",
@@ -4120,14 +4120,14 @@
       ],
       "description": "Enhancement suite for Gemini, AI Studio, Claude & ChatGPT — plus a prompt manager for any web UI, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude 与 ChatGPT 的增强套件；提示词管理器可用于任意 Web UI，含 DeepSeek Harness。",
       "summary": "多平台增强套件 + 提示词管理",
-      "stars": 20820,
+      "stars": 20844,
       "matchScore": 72,
       "license": "GPL-3.0",
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T23:04:49Z",
+      "pushedAt": "2026-12-06T01:07:24Z",
       "archived": false,
-      "forks": 706,
-      "openIssues": 2
+      "forks": 708,
+      "openIssues": 6
     }
   ]
 }
